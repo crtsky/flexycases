@@ -1,0 +1,16 @@
+# local tooling
+.env
+.DS_Store
+*.log
+tmp/
+bin/
+coverage.out
+
+# frontend
+node_modules/
+
+# local Docker data; the directory exists in the project but its contents are not tracked
+/data/*
+!/data/neo4j/
+/data/neo4j/*
+!/data/neo4j/.gitkeep

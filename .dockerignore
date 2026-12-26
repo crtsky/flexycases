@@ -1,0 +1,11 @@
+.git
+.gitignore
+.env
+node_modules
+tmp
+bin
+coverage.out
+*.log
+.DS_Store
+
+data
